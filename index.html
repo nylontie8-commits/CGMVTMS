@@ -400,7 +400,7 @@
   };
 
   function getApiUrl() {
-    return (window.SUPABASE_URL || 'https://afqgaeewsqoxiiedmqnw.supabase.co') + '/functions/v1/vtms-send';
+    return (window.SUPABASE_URL || 'https://afqgaeewsqoxiiedmqnw.supabase.co') + '/functions/v1/dynamic-function';
   }
   const API_ENDPOINT = getApiUrl();
   const API_HEADERS = { 'apikey': (window.SUPABASE_ANON_KEY || 'sb_publishable_gz6wp8uuxIgdq-huXXOw4Q_GQwvQ4WL'), 'Authorization': 'Bearer ' + (window.SUPABASE_ANON_KEY || 'sb_publishable_gz6wp8uuxIgdq-huXXOw4Q_GQwvQ4WL') };
